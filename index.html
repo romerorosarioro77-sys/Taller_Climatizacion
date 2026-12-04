@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climatización y Refrigeración | Expo Técnica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-hvac" aria-hidden="true">
+        <svg class="floating-flake flake-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
+            <circle cx="12" cy="12" r="3"/>
+        </svg>
+        <svg class="floating-flake flake-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 12c0-3 2.5-5 5-5s3 2 1 4-4 1-6 1zm0 0c3 0 5 2.5 5 5s-2 3-4 1-1-4-1-6zm0 0c0 3-2.5 5-5 5s-3-2-1-4 4-1 6-1zm0 0c-3 0-5-2.5-5-5s2-3 4-1 1 4 1 6z"/>
+        </svg>
+        <svg class="floating-flake flake-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
+        </svg>
+    </div>
+
+    <header class="hero">
+        <div class="hero-turbine" aria-hidden="true">
+            <svg class="turbine-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="2.5"/>
+                <path d="M12 9.5C12 6.5 14.5 4.5 17 5.5C18.5 6.1 18 8.5 15.5 10"/>
+                <path d="M14.5 12C17.5 12 19.5 14.5 18.5 17C17.9 18.5 15.5 18 14 15.5"/>
+                <path d="M12 14.5C12 17.5 9.5 19.5 7 18.5C5.5 17.9 6 15.5 8.5 14"/>
+                <path d="M9.5 12C6.5 12 4.5 9.5 5.5 7C6.1 5.5 8.5 6 10 8.5"/>
+            </svg>
+        </div>
+
+        <div class="school-brand">
+            <div class="logo-ring">
+                <img src="media/logo_escuela.png" alt="Logo Escuela Técnica">
+            </div>
+            <div class="school-info">
+                <span class="school-tag">EXPO TÉCNICA 2026</span>
+                
+            </div>
+        </div>
+
+        <h1>TALLER DE <span>CLIMATIZACIÓN</span></h1>
+        <p>Instalación, diagnóstico termodinámico, vacío, presurización y puesta en marcha de sistemas frigoríficos</p>
+        
+        <div class="specs-bar">
+            <div class="spec-item">
+                <span class="spec-val">R410A / R22</span>
+                <span class="spec-lbl">Refrigerantes</span>
+            </div>
+            <div class="spec-item">
+                <span class="spec-val pressure-pulse">500 Micrones</span>
+                <span class="spec-lbl">Vacío Óptimo</span>
+            </div>
+            <div class="spec-item">
+                <span class="spec-val">ΔT 12°C</span>
+                <span class="spec-lbl">Salto Térmico</span>
+            </div>
+        </div>
+    </header>
+    <div class="cool-stripe"></div>
+
+    <nav class="tabs">
+        <button class="tab-btn active" onclick="openTab('proceso', this)">
+            <span class="icon">❄️</span> Proceso (16)
+        </button>
+        <button class="tab-btn" onclick="openTab('videos', this)">
+            <span class="icon">🎬</span> Pruebas (4)
+        </button>
+                <button class="tab-btn" onclick="openTab('practica', this)">
+            <span class="icon">🛠️</span> Práctica Prof.
+        </button>
+
+    </nav>
+
+    <section id="proceso" class="section active">
+        <div class="timeline">
+            
+            <div class="timeline-item">
+                <div class="timeline-dot">01</div>
+                <div class="step-card">
+                    <div class="step-header">
+                        <h3>Montaje y Preparación de Cañerías</h3>
+                        <span class="tool-tag">Cortacaños • Pestañadora • Dobladora</span>
+                    </div>
+                    <div class="step-gallery">
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.33.jpeg', 'Inspección inicial de componentes y herramientas')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.33.jpeg" alt="Preparación">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.40.jpeg', 'Armado de línea frigorífica de cobre')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.40.jpeg" alt="Cañerías">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.41.jpeg', 'Realización de pestañas y abocardado')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.41.jpeg" alt="Abocardado">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.42 (1).jpeg', 'Ajuste de tuercas y conexiones mecánicas')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.42 (1).jpeg" alt="Conexiones">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                    </div>
+                    <p class="step-desc">Corte calibrado de caños de cobre, escariado interno, pestañado con prensa excéntrica y vinculación entre unidad evaporadora y condensadora.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot">02</div>
+                <div class="step-card">
+                    <div class="step-header">
+                        <h3>Interconexión Eléctrica y Control</h3>
+                        <span class="tool-tag">Multímetro • Pinza Amperométrica</span>
+                    </div>
+                    <div class="step-gallery">
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.42 (2).jpeg', 'Cableado de bornera de interconexión')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.42 (2).jpeg" alt="Bornera">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.42.jpeg', 'Verificación de continuidad y aislación')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.42.jpeg" alt="Medición eléctrica">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.43 (1).jpeg', 'Revisión de sensores y placa de comando')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.43 (1).jpeg" alt="Sensores">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.43 (2).jpeg', 'Ordenamiento de conductores y protecciones')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.43 (2).jpeg" alt="Protecciones">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                    </div>
+                    <p class="step-desc">Identificación de fase, neutro, tierra y señal de control. Verificación de capacitores de marcha, motocompresor y forzadores.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot">03</div>
+                <div class="step-card">
+                    <div class="step-header">
+                        <h3>Presurización y Vacío del Circuito</h3>
+                        <span class="tool-tag">Manifold • Bomba de Vacío • Nitrógeno</span>
+                    </div>
+                    <div class="step-gallery">
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.43.jpeg', 'Conexión del puente de manómetros (Manifold)')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.43.jpeg" alt="Manifold">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.44 (1).jpeg', 'Prueba de estanqueidad y control de fugas')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.44 (1).jpeg" alt="Estanqueidad">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.44 (2).jpeg', 'Extracción de humedad e incondensables')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.44 (2).jpeg" alt="Vacío">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.44.jpeg', 'Lectura de presión negativa en manómetro de baja')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.44.jpeg" alt="Lectura vacío">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                    </div>
+                    <p class="step-desc">Prueba de hermeticidad con nitrógeno seco y posterior proceso de vacío profundo para deshidratar el circuito frigorífico antes de liberar el gas.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot">04</div>
+                <div class="step-card">
+                    <div class="step-header">
+                        <h3>Carga de Gas y Rendimiento Térmico</h3>
+                        <span class="tool-tag">Termómetro Digital • Balanza</span>
+                    </div>
+                    <div class="step-gallery">
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.45 (1).jpeg', 'Control de presión de trabajo en marcha')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.45 (1).jpeg" alt="Presión trabajo">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.45.jpeg', 'Medición de consumo nominal con pinza')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.45.jpeg" alt="Consumo">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.46 (1).jpeg', 'Control de temperatura de retorno e inyección')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.46 (1).jpeg" alt="Temperatura">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('media/WhatsApp Image 2026-12-03 at 16.37.46.jpeg', 'Equipo operando en régimen óptimo')">
+                            <img src="media/WhatsApp Image 2026-12-03 at 16.37.46.jpeg" alt="Equipo funcionando">
+                            <span class="zoom-hint">🔍 Ampliar</span>
+                        </div>
+                    </div>
+                    <p class="step-desc">Puesta en régimen del equipo, verificación de sobrecalentamiento, consumo eléctrico (Amperes) y salto térmico en la unidad interior.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="videos" class="section">
+        <div class="section-intro">
+            <h2>Pruebas y Funcionamiento</h2>
+            <p>Videos reales de las mediciones, presiones y marcha de los equipos en el taller.</p>
+        </div>
+        <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+        <!-- PESTAÑA 3: PRÁCTICA PROFESIONALIZANTE -->
+    <section id="practica" class="section">
+        <div class="section-intro">
+            <h2>Práctica Profesionalizante</h2>
+            <p>Aplicación real de conocimientos técnicos en campo y mantenimiento preventivo/correctivo.</p>
+        </div>
+
+        <div class="practica-card">
+            <!-- Foto única destacada -->
+            <div class="practica-media-box">
+                <span class="practica-badge">📸 REGISTRO EN CAMPO</span>
+                <div class="practica-img-wrap" onclick="openModal(this.querySelector('img').src, 'Trabajo realizado durante las Prácticas Profesionalizantes')">
+                    <img src="media/practica_foto.jpeg" alt="Práctica Profesionalizante">
+                    <span class="zoom-hint">🔍 Ampliar foto</span>
+                </div>
+            </div>
+
+            <!-- Descripción del trabajo -->
+            <div class="practica-body">
+                <h3>Intervención Técnica Real</h3>
+                <p>Desempeño en entornos reales de trabajo aplicando protocolos de seguridad eléctrica, diagnóstico de fallas, limpieza de unidades y control de parámetros frigoríficos bajo supervisión técnica.</p>
+            </div>
+
+            <!-- Video único destacado -->
+            <div class="practica-media-box">
+                <span class="practica-badge">🎬 VIDEO DE LA PRÁCTICA</span>
+                <video src="media/practica_video.mp4#t=0.5" controls playsinline preload="metadata" class="practica-video"></video>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="modal" id="imgModal" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="close-btn" onclick="closeModal()">✕</button>
+            <img id="modalImg" src="" alt="Vista ampliada">
+            <p id="modalCaption"></p>
+        </div>
+    </div>
+
+    <footer class="school-footer">
+        <img src="media/logo_escuela.png" alt="Escudo Escuela Técnica">
+
+        <span>Stand de Climatización y Refrigeración • Muestra Anual</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
